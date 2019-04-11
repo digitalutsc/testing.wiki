@@ -1,0 +1,1 @@
+This wiki stores testing objects and spreadsheet related to specific applications. The testing process for upgrades in our theme is kept in our Redmine wiki.
